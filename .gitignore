@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Secrets — NEVER commit
+.env
+
+# VS Code
+.vscode/
+
+# Output files (generated at runtime)
+output_json/
+summary.csv
+error_log.json
+
+# OS
+Thumbs.db
+.DS_Store
